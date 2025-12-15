@@ -44,7 +44,7 @@ A modern, full-stack web application for managing Aadhaar service appointments a
 
 ### 1. Clone the Repository
 `ash
-git clone https://github.com/01-Deep-Prajapati/adhaar-appointment-system.git
+git clone https://github.com/purvdhediya007/adhaar-appointment-system.git
 cd adhaar-appointment-system
 `
 
